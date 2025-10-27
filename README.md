@@ -1,46 +1,170 @@
-# Getting Started with Create React App
+# Prisha Foundation - Speech Therapy Clinic Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive React web application for Prisha Foundation, a speech therapy clinic specializing in helping children with autism communicate better.
 
-## Available Scripts
+## Features
 
-In the project directory, you can run:
+### 🏠 **Home Page**
+- Hero section with compelling tagline
+- Quick "Book an Appointment" button
+- Introduction to clinic services
+- Call-to-action sections
 
-### `npm start`
+### 👥 **About Us Page**
+- Clinic mission and values
+- Founder's story and credentials
+- Team member profiles
+- Professional background information
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+### 🎯 **Services Page**
+- Speech Therapy for Autism
+- Language Therapy
+- Social Skills Therapy
+- Detailed service descriptions
+- Therapy process overview
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### 💬 **Testimonials Page**
+- Parent testimonials and reviews
+- Success stories with milestones
+- Progress highlights
+- Real family experiences
 
-### `npm test`
+### 📚 **Resources/Blog Page**
+- Educational articles and tips
+- Video content for parents
+- Downloadable guides and checklists
+- Newsletter subscription
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 📞 **Contact Us Page**
+- Contact information and office hours
+- Interactive contact form
+- Map placeholder for location
+- Multiple contact methods
 
-### `npm run build`
+### 📅 **Booking Page**
+- Interactive time slot selection
+- 45-minute session slots (9 AM - 5 PM)
+- Real-time availability display
+- Complete booking form with validation
+- Date picker for appointment scheduling
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 🎨 **Design Features**
+- Clean, modern UI with Tailwind CSS
+- Fully responsive design (mobile-first)
+- Accessible color scheme and typography
+- Professional clinic branding
+- Smooth transitions and hover effects
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Technology Stack
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- **React 18** with TypeScript
+- **React Router** for navigation
+- **Tailwind CSS** for styling
+- **Create React App** for build tooling
 
-### `npm run eject`
+## Getting Started
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Installation
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd prisha-foundation
+```
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+2. Install dependencies:
+```bash
+npm install
+```
 
-## Learn More
+3. Start the development server:
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+4. Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Building for Production
+
+```bash
+npm run build
+```
+
+This builds the app for production to the `build` folder.
+
+## Project Structure
+
+```
+src/
+├── components/
+│   ├── Header.tsx          # Navigation header
+│   └── Footer.tsx          # Site footer
+├── pages/
+│   ├── Home.tsx            # Landing page
+│   ├── About.tsx           # About us page
+│   ├── Services.tsx        # Services overview
+│   ├── Testimonials.tsx    # Client testimonials
+│   ├── Resources.tsx       # Blog and resources
+│   ├── Contact.tsx         # Contact information
+│   └── Booking.tsx         # Appointment booking
+├── App.tsx                 # Main app component with routing
+├── index.tsx               # App entry point
+└── index.css               # Global styles with Tailwind
+```
+
+## Key Features
+
+### Responsive Design
+- Mobile-first approach
+- Breakpoints for tablet and desktop
+- Touch-friendly interface elements
+- Optimized for all screen sizes
+
+### Accessibility
+- Semantic HTML structure
+- ARIA labels and roles
+- Keyboard navigation support
+- High contrast color scheme
+
+### Performance
+- Optimized bundle size
+- Lazy loading for images
+- Efficient state management
+- Fast page transitions
+
+## Customization
+
+### Colors
+The app uses a custom color palette defined in `tailwind.config.js`:
+- Primary: Blue tones for trust and professionalism
+- Secondary: Yellow tones for warmth and energy
+- Gray: Neutral tones for text and backgrounds
+
+### Content
+All content is easily customizable through the component files. Simply edit the text, images, and data arrays in each page component.
+
+### Styling
+Tailwind CSS classes are used throughout for consistent styling. The design system can be extended by modifying the Tailwind configuration.
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## License
+
+This project is created for Prisha Foundation. All rights reserved.
+
+## Support
+
+For technical support or questions about this website, please contact the development team or reach out to Prisha Foundation directly.
+
+---
+
+**Prisha Foundation** - Helping Children with Autism Communicate Better
